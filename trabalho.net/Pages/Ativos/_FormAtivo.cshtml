@@ -1,0 +1,24 @@
+@model trabalho.net.Models.Ativo
+
+<div class="form-group">
+    <label asp-for="Tipo">Tipo</label>
+    <select asp-for="Tipo" asp-items="Html.GetEnumSelectList<trabalho.net.Models.TipoAtivo>()" class="form-control">
+        <option value="">-- Selecione --</option>
+    </select>
+    <span asp-validation-for="Tipo" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Processador">Processador</label>
+    <input asp-for="Processador" class="form-control" />
+    <span asp-validation-for="Processador" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Memoria">Memória (GB)</label>
+    <input asp-for="Memoria" class="form-control" type="number" />
+    <span asp-validation-for="Memoria" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="UsuarioResponsavel">Usuário Responsável</label>
+    <input asp-for="UsuarioResponsavel" class="form-control" />
+    <span asp-validation-for="UsuarioResponsavel" class="text-danger"></span>
+</div>

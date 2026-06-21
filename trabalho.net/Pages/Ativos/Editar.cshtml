@@ -1,0 +1,22 @@
+@page
+@model trabalho.net.Pages.Ativos.EditarModel
+@{
+    ViewData["Title"] = "Editar Ativo";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form method="post">
+
+    <input type="hidden" asp-for="Ativo.Id" />
+
+    <partial name="_FormAtivo" for="Ativo" />
+
+    <button type="submit" class="btn btn-primary">Salvar</button>
+    <a asp-page="/Ativos/Index" class="btn btn-secondary">Cancelar</a>
+
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,17 @@
+@page
+@model trabalho.net.Pages.Ativos.CriarModel
+@{
+    ViewData["Title"] = "Cadastrar Ativo";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form method="post">
+
+    <partial name="_FormAtivo" for="Ativo" />
+    <button type="submit" class="btn btn-primary">Cadastrar</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

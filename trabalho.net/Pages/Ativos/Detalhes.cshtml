@@ -1,0 +1,30 @@
+@page
+@model trabalho.net.Pages.Ativos.DetalhesModel
+@{
+    ViewData["Title"] = "Detalhes do Ativo";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div>
+    <label>ID: </label>
+    <span>@Model.Ativo.Id</span>
+</div>
+<div>
+    <label>Tipo: </label>
+    <span>@Model.Ativo.Tipo</span>
+</div>
+<div>
+    <label>Processador: </label>
+    <span>@Model.Ativo.Processador</span>
+</div>
+<div>
+    <label>Memória: </label>
+    <span>@Model.Ativo.Memoria GB</span>
+</div>
+<div>
+    <label>Usuário Responsável: </label>
+    <span>@Model.Ativo.UsuarioResponsavel</span>
+</div>
+
+<a class="btn btn-secondary" asp-page="/Ativos/Index">Voltar</a>
